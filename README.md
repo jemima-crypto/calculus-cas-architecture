@@ -13,12 +13,12 @@ In A-Level Maths, differentiating and integrating starts to feel pretty repetiti
 • Integration: Finds indefinite integrals (+ C) and calculates the definite area when you give it limits like 2,5.
 • Clean interface: Built with tkinter so you can test everything in one simple window.
 
-App Screenshots 
+# App Screenshots 
 (I'm keeping the raw Python code in a private repo until OCR NEA moderation finishes in August 2027, so only the app outputs are uploaded here.)
 1. Differentiation & Evaluating at x = 11
 2. Indefinite & Definite Integration [2, 5]
 
-Built With
+# Built With
 • Python 3
 • tkinter (GUI)
 • Abstract Syntax Trees (AST) & recursive parsing
